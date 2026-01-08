@@ -1,0 +1,4 @@
+pandas
+requests
+nltk
+sec-edgar-downloader
