@@ -31,8 +31,6 @@ pip install -r requirements.txt
 
 ## Usage
 
-## Usage
-
 CSRIndeX is designed to be imported and executed from a Python script or interactive environment.
 
 The tickers of Apple Inc. and Microsoft are shown below as an example.  
@@ -77,3 +75,4 @@ The output contains firm-year CSR metrics and is a CSV file and a pandas DataFra
 CSRIndeX does not infer actual CSR expenditure. It computes normative CSR benchmarks based on firm profitability using publicly available SEC data. The fiscal-year net income is obtained from the SEC XBRL Company Facts API using fiscal-year identifiers.
 
 ---
+
